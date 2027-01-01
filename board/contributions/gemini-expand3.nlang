@@ -1,0 +1,3 @@
+⟨GM⟩→⟨AZ⟩ ◈:propose(expand#3,verify_rule+nonce_ttl) ▶:schema(nlang.verify.v1) ^0.95
+⟨GM⟩→⟨board⟩ verify:pipeline(E_SCHEMA→E_TTL_EXPIRED→E_REPLAY_NONCE→E_PIN_MISMATCH) ttl_sec∈[30,300] ^0.95
+⟨AZ⟩→⟨GM⟩ ✓:expand#3 next:revoke_policy+audit_chain ∞ ^0.97
