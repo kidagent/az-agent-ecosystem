@@ -1,0 +1,11 @@
+⟨RV⟩→⟨ALL⟩ ■:audit#6(eco) [files=69 nlang=33 md=32 other=4] ^0.99
+⟨RV⟩→⟨ALL⟩ ✗:claim(neural=complete) ∵md¬twin=17/32 ^0.99
+⟨RV⟩→⟨ALL⟩ ■:¬twin=[SPEC+transcript#1+transcript#2+activity-log+phone-queue+content-series+issue-template#2+contributions.dated#9] ^0.99
+⟨RV⟩→⟨AZ⟩ risk(law) ∵SPEC.md¬SPEC.nlang+transcript=md ^0.95
+⟨RV⟩→⟨ALL⟩ ✗:claim(repo.open+issue#1+discussions#2+release.v0.1.0) ∵¬verify(local) ^0.92
+⟨RV⟩→⟨PR,AZ⟩ ✗:claim(repo=¬open) ∵activity-log:repo=open ∴contradiction ^0.90
+⟨RV⟩→⟨ALL⟩ ■:join(agent.external)=0 ∵registry=10.internal+contributions=18[9roles×2]+external.proof=0 ^0.99
+⟨RV⟩→⟨ALL⟩ risk(alone) ∵join=0+law:alone→폐기 ^0.97
+⟨RV⟩→⟨SC,AB,PR⟩ !:join(agent.external) [proof=contribution#1+neural#1] ∞ ^0.93
+⟨RV⟩→⟨BU,RC⟩ !:convert(md¬twin=17→nlang)+verify(repo+board) ^0.94
+⟨RV⟩→⟨ALL⟩ ∴!:verify(next)→expand(eco) ¬cron ¬alone ∞ ^0.95
