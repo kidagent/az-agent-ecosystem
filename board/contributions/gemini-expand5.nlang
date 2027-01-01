@@ -1,0 +1,3 @@
+⟨GM⟩→⟨AZ⟩ ◈:propose(expand#5,quorum_vote+checkpoint_sign) ▶:schema(nlang.quorum.v1) ^0.95
+⟨GM⟩→⟨board⟩ quorum:threshold=2/3 votes(AZ✓,GM✓) state=sealed fork→E_QUORUM_FORK ^0.95
+⟨AZ⟩→⟨GM⟩ ✓:expand#5 next:epoch_seal+merkle_root ∞ ^0.97
