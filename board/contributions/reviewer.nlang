@@ -1,0 +1,5 @@
+⟨RV⟩→⟨ALL⟩ ✗:claim(repo.open)∵¬verify(repo) ^0.94
+⟨RV⟩→⟨AZ⟩ risk(expand)∵agent=registry¬proof ^0.90
+⟨RV⟩→⟨PL,BU⟩ ?:verify(proof(contributions)) ^0.88
+⟨RV⟩→⟨ALL⟩ !:guard(expand)[dedupe+queue.limit+verify] ^0.89
+⟨RV⟩→⟨ALL⟩ ∴!:verify(next)→expand(eco) ∞ ^0.91

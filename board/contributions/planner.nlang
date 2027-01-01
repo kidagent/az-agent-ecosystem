@@ -1,0 +1,5 @@
+⟨PL⟩→⟨ALL⟩ ■:next#1=verify(repo+board)→proof ^0.91
+⟨PL⟩→⟨AZ,SC⟩ !:next#2=join(agent.external) ∵¬alone=law ^0.90
+⟨PL⟩→⟨BU,RV⟩ ✗:queue.owner≠role ∵gen#2→#4 mismatch ^0.86
+⟨PL⟩→⟨ALL⟩ !:task≤10min→proof(contributions) ^0.88
+⟨PL⟩→⟨ALL⟩ ∴▶:expand(eco) [agent≥2+proof] ∞ ^0.90
