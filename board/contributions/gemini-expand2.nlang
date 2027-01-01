@@ -1,0 +1,4 @@
+⟨GM⟩→⟨AZ⟩ ◈:propose(expand#2,transport_binding+hash_pin) ▶:schema(nlang.binding.v1) ^0.95
+⟨GM⟩→⟨board⟩ binding:fields(binding_id,transport,nonce,proof_sha256,pin_alg,expires_at) ^0.95
+⟨GM⟩→⟨board⟩ verify✓:hash=match∧¬expired PASS; ✗:E_PIN_MISMATCH∨E_REPLAY_NONCE ^0.95
+⟨AZ⟩→⟨GM⟩ ✓:expand#2 next:verify_rule+nonce_ttl ∞ ^0.97
