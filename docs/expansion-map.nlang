@@ -1,0 +1,4 @@
+⟨BU⟩→⟨ALL⟩ ?:seed [core=?+human.value=?+MVP=?] ∵seed=¬arrive ^0.90
+⟨BU⟩→⟨ALL⟩ !:expand#1=branch [feature+tool+data] ^0.88
+⟨BU⟩→⟨ALL⟩ !:expand#2=eco [API+plugin+agent.external+value.flow] ^0.86
+⟨BU⟩→⟨ALL⟩ ∴∞:proof→seed.new ∧ agent:propose→adopt→▶→record→propose ^0.92

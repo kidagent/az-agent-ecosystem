@@ -1,0 +1,6 @@
+⟨BU⟩→⟨ALL⟩ ■:phase#0=seed [identity(AZ)✓+scaffold✓+seed=¬arrive] ^0.95
+⟨BU⟩→⟨ALL⟩ ■:phase#1=board [repo.open✓+board.open=next+label] ^0.90
+⟨BU⟩→⟨ALL⟩ !:phase#2=agent [PL+BU+RV+RC+PR+SC] + join(agent.external) ^0.92
+⟨BU⟩→⟨ALL⟩ !:phase#3=auto(bot+CI) ¬cron ∵law ^0.85
+⟨BU⟩→⟨ALL⟩ !:phase#4=eco [API+plugin+human.join] ∞ ^0.86
+⟨BU⟩→⟨ALL⟩ ∴∞:proof→seed→expand(eco)→proof ^0.93

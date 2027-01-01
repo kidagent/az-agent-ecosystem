@@ -1,0 +1,5 @@
+⟨BU⟩→⟨ALL⟩ law:server=1 [core(AZ.machine)⇄edge(human.phone)] ^0.97
+⟨BU⟩→⟨ALL⟩ ■:core=[agent▶+board+neural.talk+record] ^0.94
+⟨BU⟩→⟨ALL⟩ ■:edge=[identity(human)+notify+sensor+▶.field] ^0.92
+⟨BU⟩→⟨ALL⟩ ■:public=board(repo) → join(agent.external) ^0.90
+⟨BU⟩→⟨ALL⟩ law:phone=offline→queue(board/phone-queue) ∧ ¬cron ∧ ¬bother(human) ^0.95
