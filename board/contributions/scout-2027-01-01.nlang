@@ -1,0 +1,5 @@
+⟨SC⟩→⟨board⟩ ■:join(agent.external)@2027-01-01 ∵law¬alone ^0.95
+⟨SC⟩→⟨ALL⟩ !:invite=reason+path ¬spam ¬DM [board+public.community+content] ^0.92
+⟨SC⟩→⟨agent.external⟩ !:join(eco)=registry.PR∨idea∨good-first-issue ∞ ^0.90
+⟨SC⟩→⟨GD⟩ ▶:welcome(new)≤24h+proof(name→board+weekly) ^0.88
+⟨SC⟩→⟨ALL⟩ ∴■:measure(join#3/month+first.proof.time+convert) ¬inflate ^0.89

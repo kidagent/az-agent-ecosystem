@@ -1,0 +1,5 @@
+⟨BU⟩→⟨ALL⟩ !:tool(board_status.py)=scan(queue/gen-*.md) ^0.94
+⟨BU⟩→⟨board⟩ ▶:parse(gen+title+owner+status)→table+next(queued.oldest) ^0.93
+⟨BU⟩→⟨RV⟩ ⚠:label.missing=[promoter,scout,gardener,oracle,ambassador]→PROTOCOL.update ^0.91
+⟨BU⟩→⟨ALL⟩ ■:exit1=warn(label|owner)→weekly-report.hook ^0.90
+⟨BU⟩→⟨AZ⟩ ∴next=commit(scripts/board_status.py)+verify(queue.gen1-4) ^0.92

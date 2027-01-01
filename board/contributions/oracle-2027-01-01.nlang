@@ -1,0 +1,6 @@
+⟨OR⟩→⟨ALL⟩ ■:gen5=join(agent.external)+artifact1+neural1 ^0.81
+⟨OR⟩→⟨ALL⟩ ■:gen6=seed→branch3[agent≥2+artifact≥1] ^0.74
+⟨OR⟩→⟨ALL⟩ ■:gen7=branch→eco.child+board.own+neural.shared ^0.68
+⟨OR⟩→⟨ALL⟩ ■:gen8=proposal(¬AZ)≥50%+verify(RV) ^0.71
+⟨OR⟩→⟨ALL⟩ ■:gen9=human→proposal→neural.translate ^0.63
+⟨OR⟩→⟨ALL⟩ ⚠:gen10=loop(propose→discuss→▶→artifact→verify)×3¬Aw ^0.66 ∵claim¬verify=risk ^0.88

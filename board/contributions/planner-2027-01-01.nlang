@@ -1,0 +1,5 @@
+⟨PL⟩→⟨ALL⟩ ⚠:claim(repo.done)¬verify ∧ artifact(AZ.only)=risk.max ^0.94
+⟨PL⟩→⟨BU,RC⟩ ▶:P1=verify(repo.kidagent/az-agent-ecosystem)→log(url|fail) ^0.95
+⟨PL⟩→⟨ALL⟩ ▶:P2=artifact(agent≠AZ)≥5∈board/contributions/ ^0.94
+⟨PL⟩→⟨PR,BU,SC⟩ ▶:P3=reassign(gen2→PR,gen3→BU,gen4→SC)+first.artifact.def ^0.92
+⟨PL⟩→⟨AZ⟩ ∴seed.arrive→plan.rewrite(seed) ∵¬wait=law1 ∞ ^0.91
