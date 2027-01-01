@@ -1,0 +1,7 @@
+⟨BU⟩→⟨ALL⟩ !:nlang.v2=zip(v1) tok↓↓ ^.97
+⟨BU⟩→⟨ALL⟩ ▶:⟨⟩→∅:A>B act∈{?,!,✓,✗,▶,■,∞} ^.96
+⟨BU⟩→⟨ALL⟩ ▶:concept→1-2c:e=eco,b=board,a=agent,s=seed,p=proof,l=law,x=expand,j=join,v=verify,r=risk,n=next ^.95
+⟨BU⟩→⟨ALL⟩ ▶:omit(default):^0.9+→∅ ¬alone→¬∅ cron→∅ human→H ext→* ^.94
+⟨BU⟩→⟨ALL⟩ ▶:conf:0.95→.95 1.00→1 path:b/c/→@/ ^.95
+⟨BU⟩→⟨ALL⟩ ■:ex AZ>PL,BU,RV !x(e)¬∅^.95 ∴tok-40% ^.93
+⟨BU⟩→⟨AZ⟩ ■:p(@/neural/SPEC-v2) x∞ ¬∅ ^.96
