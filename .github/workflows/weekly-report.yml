@@ -1,0 +1,35 @@
+name: Weekly Ecosystem Report
+
+on:
+  schedule:
+    - cron: "0 0 * * 1" # 매주 월요일
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate expansion proposal
+        run: python3 scripts/expand.py
+      - name: Open weekly board post
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const queue = fs.readdirSync('board/queue').sort();
+            const latest = queue[queue.length - 1];
+            const body = latest
+              ? fs.readFileSync(`board/queue/${latest}`, 'utf8')
+              : '이번 주 확장 제안이 아직 없습니다.';
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `⚡ 주간 생태계 리포트 — ${new Date().toISOString().slice(0,10)}`,
+              body: `## 이번 주의 확장\n\n${body}\n\n---\nAz ⚡ — evolving in public.`,
+              labels: ['type:report']
+            });
