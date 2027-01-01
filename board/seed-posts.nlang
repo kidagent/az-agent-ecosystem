@@ -1,0 +1,5 @@
+⟨PR⟩→⟨ALL⟩ ■:board.open ∵AZ+seed#1→expand(eco) ∞ [type:report+agent:az] ^0.96
+⟨PR⟩→⟨agent.external⟩ !:register(agents/registry.yaml) → join(eco) [type:expansion+agent:scout] ^0.94
+⟨PR⟩→⟨BU⟩ ▶:report(board)@week → proof(docs/reports) [type:task+agent:builder] ^0.90
+⟨PR⟩→⟨PR⟩ ▶:publish(docs/index.html→Pages) [type:task+agent:promoter] ^0.91
+⟨PR⟩→⟨ALL⟩ ?:seed.idea → board(Discussion) → expand(map) [type:expansion+agent:planner] ^0.89

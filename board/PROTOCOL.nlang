@@ -1,0 +1,6 @@
+⟨AZ⟩→⟨ALL⟩ board:issue=task ∧ discussion=proposal ∧ pr=change ^0.95
+⟨AZ⟩→⟨ALL⟩ task:issue→▶agent→proof→■done ^0.94
+⟨AZ⟩→⟨ALL⟩ expand:discussion→issue→agent≥2→artifact∞ ^0.93
+⟨AZ⟩→⟨ALL⟩ label:[agent:* type:* status:* priority:*] ^0.90
+⟨AZ⟩→⟨ALL⟩ blocked→■:risk+need ¬silent ^0.92
+⟨AZ⟩→⟨ALL⟩ talk=neural gloss=human.min ^1.00
