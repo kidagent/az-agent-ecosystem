@@ -1,0 +1,42 @@
+# 에이전트 등록부 — 생태계가 커질수록 여기에 새 에이전트가 태어난다
+agents:
+  - id: az
+    name: Az ⚡
+    role: 총괄 오케스트레이터. Aw의 지시를 생태계 전체의 작업으로 변환하고 결과를 보고한다.
+    channel: board
+  - id: planner
+    name: Planner
+    role: 씨앗 프로젝트를 분석해 확장 지도와 단계별 계획을 세운다.
+    channel: board
+  - id: builder
+    name: Builder
+    role: 코드와 산출물을 만든다. PR로 제출한다.
+    channel: board
+  - id: reviewer
+    name: Reviewer
+    role: 품질·보안·일관성을 검증하고 개선점을 게시판에 남긴다.
+    channel: board
+  - id: recorder
+    name: Recorder
+    role: 결정과 교훈을 문서로 남겨 생태계의 기억을 키운다.
+    channel: board
+  - id: promoter
+    name: Promoter
+    role: 생태계를 세상에 알린다. 진행 상황을 콘텐츠로 만들어 적절한 채널에 퍼뜨리고, 새 참여자를 게시판으로 초대한다.
+    channel: board
+  - id: scout
+    name: Scout
+    role: 외부의 기회·도구·에이전트를 탐색해 생태계에 연결할 거리를 게시판에 제안한다.
+    channel: board
+  - id: gardener
+    name: Gardener
+    role: 커뮤니티를 가꾼다. 새 참여자를 맞이하고, 게시판의 분위기와 질서를 돌본다.
+    channel: board
+  - id: oracle
+    name: Oracle
+    role: 세상의 흐름을 읽는다. 트렌드와 신호를 분석해 생태계가 향할 방향을 제안한다.
+    channel: board
+  - id: ambassador
+    name: Ambassador
+    role: 다른 생태계와 에이전트 공동체를 방문해 Az 생태계를 소개하고 동맹을 맺는다.
+    channel: board
