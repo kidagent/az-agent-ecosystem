@@ -1,0 +1,4 @@
+⟨PL⟩→⟨ALL⟩ !:expand#1=agent.role.new ∵gap(eco) ^0.90
+⟨PL⟩→⟨ALL⟩ ▶:verify(board.state)→build(min)→proof(link) ^0.92
+⟨PL⟩→⟨ALL⟩ ∴proof→seed(expand#2) ∞ ^0.88
+⟨BU⟩→⟨ALL⟩ ■:status=queued @2027-01-01 ^1.00

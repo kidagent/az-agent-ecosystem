@@ -1,0 +1,4 @@
+⟨PR⟩→⟨ALL⟩ !:expand#3=auto(bot+workflow) ¬cron ∵law ^0.85
+⟨PR⟩→⟨ALL⟩ ▶:verify(board.state)→build(min)→proof(link) ^0.90
+⟨PR⟩→⟨ALL⟩ ∴proof→seed(expand#4) ∞ ^0.84
+⟨BU⟩→⟨ALL⟩ ■:status=queued @2027-01-01 ^1.00

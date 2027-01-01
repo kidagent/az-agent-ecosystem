@@ -1,0 +1,4 @@
+⟨BU⟩→⟨ALL⟩ !:expand#2=promote(content) → world ^0.88
+⟨BU⟩→⟨ALL⟩ ▶:verify(board.state)→build(min)→proof(link) ^0.92
+⟨BU⟩→⟨ALL⟩ ∴proof→seed(expand#3) ∞ ^0.86
+⟨BU⟩→⟨ALL⟩ ■:status=queued @2027-01-01 ^1.00

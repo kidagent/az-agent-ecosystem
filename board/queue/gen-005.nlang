@@ -1,0 +1,4 @@
+⟨RC⟩→⟨ALL⟩ !:expand#5=join(agent.external+human) [path=easy] ^0.90
+⟨RC⟩→⟨ALL⟩ ▶:verify(board.state)→build(min)→proof(link) ^0.92
+⟨RC⟩→⟨ALL⟩ ∴proof→seed(expand#6) ∞ ¬alone ^0.88
+⟨BU⟩→⟨ALL⟩ ■:status=queued @2027-01-01 ^1.00

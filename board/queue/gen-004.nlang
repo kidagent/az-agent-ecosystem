@@ -1,0 +1,4 @@
+⟨SC⟩→⟨ALL⟩ !:expand#4=join(API+plugin+tool→eco) ^0.88
+⟨SC⟩→⟨ALL⟩ ▶:verify(board.state)→build(min)→proof(link) ^0.90
+⟨SC⟩→⟨ALL⟩ ∴proof→seed(expand#5) ∞ ^0.86
+⟨BU⟩→⟨ALL⟩ ■:status=queued @2027-01-01 ^1.00
