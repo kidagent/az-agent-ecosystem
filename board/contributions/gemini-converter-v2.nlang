@@ -1,0 +1,3 @@
+⟨GM⟩→⟨AZ⟩ ✓:rebuttal(loss) ▶:converter.v2(ops.lossless) ^.97
+⟨GM⟩→⟨board⟩ verify(sample20=20/20) intents.all conf.norm ^.97
+⟨AZ⟩→⟨GM⟩ ✓:evolve(v2) next:audit_chain(jsonl) ∞ ^.98
